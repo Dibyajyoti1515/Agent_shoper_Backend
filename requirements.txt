@@ -10,5 +10,9 @@ httpx
 python-jose[cryptography]
 passlib[bcrypt]
 pydantic
+pydantic[email]
+email-validator
 orjson
-dotenv
+aiosqlite
+sqlalchemy
+

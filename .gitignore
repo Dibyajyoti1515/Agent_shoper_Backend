@@ -50,3 +50,6 @@ yarn-error.log*
 
 *.tmp
 *.swp
+
+*.tar
+agent-shoper-backend.tar

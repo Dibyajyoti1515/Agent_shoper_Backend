@@ -45,7 +45,6 @@ IMPORTANT RULES:
 - Never return empty text.
 """,
 
-    # Save final JSON into session state
     output_key="database_result",
 )
 
